@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>LS STORE - Moda Esportiva</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>LS STORE</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+
+    <!-- 🛒 CARRINHO COM TOTAL -->
+    <div class="icons">
+        🛒 <span onclick="mostrarCarrinho()">
+            <span id="qtd">0</span> itens |
+            R$ <span id="valorTotal">0,00</span>
+        </span>
+    </div>
+</header>
+
+<!-- 🎯 BANNER -->
+<section class="banner">
+    <h2>Nova Coleção 2026</h2>
+    <p>Estilo, conforto e atitude.</p>
+
+    <button onclick="verProdutos()">Ver Produtos</button>
+</section>
+
+<!-- ⭐ DESTAQUES -->
+<section class="destaques">
+    <h2>Destaques</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="Imagens/tenis1.png.jpg">
+            <p>Tênis</p>
+        </div>
+
+        <div class="card">
+            <img src="Imagens/camisa1.png.jpg">
+            <p>Camiseta</p>
+        </div>
+
+        <div class="card">
+            <img src="Imagens/short1.png.jpg">
+            <p>Short</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- 🛒 CARRINHO GLOBAL -->
+<div id="carrinho" class="modal">
+    <h2>Seu Carrinho</h2>
+
+    <ul id="listaCarrinho"></ul>
+
+    <h3 id="total">Total: R$ 0,00</h3>
+
+    <button onclick="fecharCarrinho()">Fechar</button>
+</div>
+
+<!-- 🎓 RODAPÉ ACADÊMICO -->
+<footer class="footer">
+
+    <div class="info">
+        <p><b>Nome:</b> Lucas Silva Gois Dos Santos</p>
+        <p><b>RA:</b> 202508315701</p>
+    </div>
+
+    <div class="logo-estacio">
+        <img src="Imagens/estacio.jpg" alt="Estácio" width="120">
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
